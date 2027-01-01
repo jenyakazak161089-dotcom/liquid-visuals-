@@ -1,0 +1,3 @@
+{"schemaVersion":1,"id":"liquidvisuals","version":"1.0.0","name":"Liquid Visuals","environment":"client",
+"entrypoints":{"client":["lv.Main"]},
+"depends":{"minecraft":"1.21.4","fabricloader":">=0.16.0","fabric-api":"*"}}
